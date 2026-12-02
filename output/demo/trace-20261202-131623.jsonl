@@ -1,0 +1,27 @@
+{"event": "run", "status": "completed", "topic": "autonomous research agents", "follow_up": "", "depth": 2, "demo": true, "version": "0.1.0"}
+{"ts": "2026-12-02T13:16:23.686105+00:00", "elapsed_s": 0.0, "step": "start", "action": "run", "detail": "topic='autonomous research agents' depth=2 demo=True", "observation": "output dir: ../output/demo"}
+{"ts": "2026-12-02T13:16:23.686225+00:00", "elapsed_s": 0.0, "step": "decompose", "action": "plan", "detail": "topic='autonomous research agents' depth=2", "observation": "4 sub-questions"}
+{"ts": "2026-12-02T13:16:23.694832+00:00", "elapsed_s": 0.01, "step": "search", "action": "search", "detail": "q='What is autonomous research agents?' [demo, no network]", "observation": "3 cached results"}
+{"ts": "2026-12-02T13:16:23.695542+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-overview [demo cache]", "observation": "784 chars extracted"}
+{"ts": "2026-12-02T13:16:23.695914+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-how-they-work [demo cache]", "observation": "873 chars extracted"}
+{"ts": "2026-12-02T13:16:23.696219+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-risks [demo cache]", "observation": "1003 chars extracted"}
+{"ts": "2026-12-02T13:16:23.696310+00:00", "elapsed_s": 0.01, "step": "search", "action": "search", "detail": "q='What is the current state of autonomous research agents?' [demo, no network]", "observation": "3 cached results"}
+{"ts": "2026-12-02T13:16:23.696519+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-overview [demo cache]", "observation": "784 chars extracted"}
+{"ts": "2026-12-02T13:16:23.696722+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-how-they-work [demo cache]", "observation": "873 chars extracted"}
+{"ts": "2026-12-02T13:16:23.697030+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-risks [demo cache]", "observation": "1003 chars extracted"}
+{"ts": "2026-12-02T13:16:23.697116+00:00", "elapsed_s": 0.01, "step": "search", "action": "search", "detail": "q='How does autonomous research agents work, and who are the key players?' [demo, no network]", "observation": "3 cached results"}
+{"ts": "2026-12-02T13:16:23.697307+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-overview [demo cache]", "observation": "784 chars extracted"}
+{"ts": "2026-12-02T13:16:23.697497+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-how-they-work [demo cache]", "observation": "873 chars extracted"}
+{"ts": "2026-12-02T13:16:23.697726+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-risks [demo cache]", "observation": "1003 chars extracted"}
+{"ts": "2026-12-02T13:16:23.697797+00:00", "elapsed_s": 0.01, "step": "search", "action": "search", "detail": "q='What are the risks, limitations, and criticisms of autonomous research agents?' [demo, no network]", "observation": "3 cached results"}
+{"ts": "2026-12-02T13:16:23.698012+00:00", "elapsed_s": 0.01, "step": "fetch", "action": "fetch", "detail": "https://example.org/research-agents-overview [demo cache]", "observation": "784 chars extracted"}
+{"ts": "2026-12-02T13:16:23.698205+00:00", "elapsed_s": 0.01, "step": "dedupe", "action": "drop", "detail": "https://example.org/research-agents-overview", "observation": "duplicate url/content"}
+{"ts": "2026-12-02T13:16:23.698223+00:00", "elapsed_s": 0.01, "step": "dedupe", "action": "drop", "detail": "https://example.org/research-agents-how-they-work", "observation": "duplicate url/content"}
+{"ts": "2026-12-02T13:16:23.698237+00:00", "elapsed_s": 0.01, "step": "dedupe", "action": "drop", "detail": "https://example.org/research-agents-risks", "observation": "duplicate url/content"}
+{"ts": "2026-12-02T13:16:23.698249+00:00", "elapsed_s": 0.01, "step": "dedupe", "action": "drop", "detail": "https://example.org/research-agents-overview", "observation": "duplicate url/content"}
+{"ts": "2026-12-02T13:16:23.698262+00:00", "elapsed_s": 0.01, "step": "dedupe", "action": "drop", "detail": "https://example.org/research-agents-how-they-work", "observation": "duplicate url/content"}
+{"ts": "2026-12-02T13:16:23.698274+00:00", "elapsed_s": 0.01, "step": "dedupe", "action": "drop", "detail": "https://example.org/research-agents-risks", "observation": "duplicate url/content"}
+{"ts": "2026-12-02T13:16:23.698285+00:00", "elapsed_s": 0.01, "step": "dedupe", "action": "drop", "detail": "https://example.org/research-agents-overview", "observation": "duplicate url/content"}
+{"ts": "2026-12-02T13:16:23.698293+00:00", "elapsed_s": 0.01, "step": "dedupe", "action": "dedupe", "detail": "10 fetched", "observation": "3 unique pages kept"}
+{"ts": "2026-12-02T13:16:23.699445+00:00", "elapsed_s": 0.01, "step": "synthesise", "action": "summarise", "detail": "4 sections from 3 pages", "observation": "extractive, verbatim sentences + citations"}
+{"ts": "2026-12-02T13:16:23.699834+00:00", "elapsed_s": 0.01, "step": "write", "action": "write", "detail": "../output/demo/autonomous-research-agents-20261202-131623.md", "observation": "3317 chars"}
